@@ -21,8 +21,8 @@ class LoginBloc extends BaseBloc<LoginEvent, LoginState> {
   }
 
   final LoginRepository _repository;
-  final TextEditingController accountController = TextEditingController(text: "manager1@gmail.com");
-  final TextEditingController passwordController = TextEditingController(text: "123456");
+  final TextEditingController accountController = TextEditingController();
+  final TextEditingController passwordController = TextEditingController();
   
   bool _isValidate(Emitter<LoginState> emit) {
     String? errorUsername = accountController.text.isEmpty

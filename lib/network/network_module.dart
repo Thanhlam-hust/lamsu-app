@@ -9,7 +9,7 @@ class NetworkModule {
 
   static final NetworkService instance = NetworkService(
     baseUrl: MyK.baseUrl,
-    setupDurationTimeOut: const Duration(seconds: 5),
+    setupDurationTimeOut: const Duration(seconds: 60),
     showTokenValue: true,
     networkAuthConfig: NetworkAuthConfig(
       endpoint: "/api/auth/refresh-token",
