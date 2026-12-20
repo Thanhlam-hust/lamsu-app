@@ -1300,7 +1300,7 @@ class _MenuItemViewState extends BaseViewState<MenuView, MenuBloc, MenuState> {
           content = _buildImageFallback(width: width, height: height, radius: radius);
         }
       } else {
-        final fullUrl = imageUrl.startsWith('/') ? '${MyK.baseUrl}$imageUrl' : imageUrl;
+        final fullUrl = MyK.resolveUrl(imageUrl);
         content = Image.network(
           fullUrl,
           width: width,

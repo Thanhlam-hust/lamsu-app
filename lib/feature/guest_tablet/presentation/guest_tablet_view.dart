@@ -1298,7 +1298,7 @@ class _GuestTabletViewState extends State<GuestTabletView> {
                 children: [
                   item.imageUrl != null && item.imageUrl!.isNotEmpty
                       ? Image.network(
-                          item.imageUrl!,
+                          MyK.resolveUrl(item.imageUrl!),
                           fit: BoxFit.cover,
                           errorBuilder: (_, _, _) => _buildPlaceholderImage(),
                         )

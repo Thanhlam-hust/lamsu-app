@@ -1,11 +1,11 @@
 {
-    "name": "lamsu_app",
-    "short_name": "lamsu_app",
+    "name": "Lamsu",
+    "short_name": "Lamsu",
     "start_url": ".",
     "display": "standalone",
     "background_color": "#0175C2",
     "theme_color": "#0175C2",
-    "description": "A new Flutter project.",
+    "description": "Lamsu - Hệ thống quản lý nhà hàng",
     "orientation": "portrait-primary",
     "prefer_related_applications": false,
     "icons": [
